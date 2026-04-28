@@ -1,0 +1,10 @@
+#LA1: First Simple Function
+def my_info():
+    print("Name: Krizzlyn")
+    print("Section: BSIT1B")
+    print("Hobbies: Sketching, Reading, Painting")
+    print("\n")
+
+#Call/invoke the function twice
+my_info()
+my_info()
